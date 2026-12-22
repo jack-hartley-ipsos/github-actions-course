@@ -1,0 +1,18 @@
+# Workflow Name
+name: First Workflow
+# When Workflow is triggered
+on: workflow_dispatch
+# Jobs to be executed
+jobs:
+  # First Job name/contents
+  first-job:
+    # Runner/Environment Job will be executed within
+    runs-on: ubuntu-latest
+    # Steps in this Job
+    steps:
+      # First Step name/contents
+      - name: Print Greeting
+        run: echo "Hello World!"
+      # Second Step name/contents
+      - name: Print Goodbye
+        run: echo "Done - Goodbye!"
